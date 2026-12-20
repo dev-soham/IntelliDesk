@@ -1,0 +1,6 @@
+{
+  "name": "IntelliDesk",
+  "description": "AI-powered customer support desk with ticket triage, sentiment analysis, knowledge-base RAG reply suggestions, role-based workspaces, and admin analytics backed by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
